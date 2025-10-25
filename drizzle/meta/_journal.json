@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1761370089801,
+      "tag": "0000_mighty_luke_cage",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1761370264216,
+      "tag": "0001_cheerful_impossible_man",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1761372330725,
+      "tag": "0002_swift_silverclaw",
+      "breakpoints": true
+    }
+  ]
+}
